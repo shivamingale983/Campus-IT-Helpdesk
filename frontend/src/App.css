@@ -1,0 +1,398 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+  padding: 20px 24px;
+  background: #172554;
+  color: #fff;
+  text-align: center;
+}
+
+.navbar .brand {
+  width: 100%;
+  margin: 0;
+  color: #fff;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.nav-links .nav-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 15px;
+  border: 1px solid #64748b;
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.nav-links .nav-button:hover,
+.nav-links .nav-button.active {
+  border-color: #2563eb;
+  background: #2563eb;
+  color: #fff;
+}
+
+.nav-links .logout-button {
+  border-color: #dc2626;
+  background: #dc2626;
+}
+
+.container {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 44px 24px;
+}
+
+.welcome {
+  width: 100%;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.welcome h1 {
+  margin: 0 0 12px;
+  color: #172554;
+  font-size: 38px;
+}
+
+.welcome p {
+  margin: 0;
+  color: #64748b;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
+  margin: 0 auto 40px;
+}
+
+.info-card {
+  width: 100%;
+  min-height: 175px;
+  padding: 24px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #fff;
+  text-align: left;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.09);
+}
+
+.info-card h3 {
+  margin-top: 0;
+  color: #1d4ed8;
+}
+
+.info-card p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.info-card span {
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 30px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.form-card h2 {
+  margin-top: 0;
+  color: #172554;
+  text-align: center;
+}
+
+.form-card > p {
+  color: #64748b;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.form-card label {
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: #fff;
+  color: #1e293b;
+  font-size: 15px;
+}
+
+.form-card input:focus,
+.form-card select:focus,
+.form-card textarea:focus {
+  border-color: #2563eb;
+  outline: 2px solid #93c5fd;
+}
+
+.form-card textarea {
+  resize: vertical;
+}
+
+.form-card button,
+.admin-heading button {
+  margin-top: 10px;
+  padding: 13px;
+  border: 0;
+  border-radius: 7px;
+  background: #1d4ed8;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.form-card button:hover,
+.admin-heading button:hover {
+  background: #1e40af;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ask-page {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.login-card {
+  max-width: 450px;
+}
+
+.ai-answer,
+.ticket-result {
+  margin-top: 22px;
+  padding: 18px;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  background: #eff6ff;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.ai-answer h1,
+.ai-answer h2,
+.ai-answer h3 {
+  color: #1d4ed8;
+}
+
+.ai-answer li {
+  margin-bottom: 8px;
+}
+
+.ticket-error {
+  margin-top: 15px;
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.admin-section {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.admin-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.admin-heading h1 {
+  margin: 0 0 8px;
+  color: #172554;
+}
+
+.admin-heading p {
+  margin: 0;
+  color: #64748b;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.ticket-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+}
+
+.ticket-table th,
+.ticket-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.ticket-table th {
+  background: #172554;
+  color: #fff;
+}
+
+.ticket-table td {
+  line-height: 1.5;
+}
+
+.ticket-table select {
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.status-label {
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+.empty-message {
+  padding: 30px;
+  border-radius: 10px;
+  background: #fff;
+  color: #64748b;
+  text-align: center;
+}
+
+.footer {
+  width: 100%;
+  padding: 20px;
+  border-top: 1px solid #e2e8f0;
+  color: #64748b;
+  font-size: 13px;
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .container {
+    padding: 34px 20px;
+  }
+
+  .dashboard {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+@media (max-width: 560px) {
+  .navbar {
+    padding: 18px 14px;
+  }
+
+  .navbar .brand {
+    font-size: 22px;
+  }
+
+  .nav-links {
+    gap: 8px;
+  }
+
+  .nav-links .nav-button {
+    padding: 9px 11px;
+    font-size: 12px;
+  }
+
+  .container {
+    padding: 28px 16px;
+  }
+
+  .welcome {
+    margin-bottom: 30px;
+  }
+
+  .welcome h1 {
+    font-size: 28px;
+  }
+
+  .welcome p {
+    font-size: 16px;
+  }
+
+  .dashboard {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    margin-bottom: 30px;
+  }
+
+  .info-card {
+    min-height: auto;
+  }
+
+  .form-card {
+    padding: 22px;
+  }
+
+  .admin-heading {
+    align-items: flex-start;
+  }
+}

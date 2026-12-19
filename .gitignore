@@ -1,0 +1,24 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Secrets and keys
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+backend/src/server-backup.ts
